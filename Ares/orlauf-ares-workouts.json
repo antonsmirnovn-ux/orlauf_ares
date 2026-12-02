@@ -1,0 +1,1155 @@
+{
+  "schemaVersion": 1,
+  "device": "Orlauf Ares",
+  "presetDurationMinutes": [
+    30,
+    40,
+    50,
+    60
+  ],
+  "sourceNote": "Адаптированные шаблоны по мотивам опубликованных тренировок. Длительности отрезков и усилия подобраны для этого каталога.",
+  "effortCalibration": {
+    "mode": "userSelectedResistanceAtComfortableCadence",
+    "effortLabels": {
+      "easy": "Легко",
+      "steady": "Ровно",
+      "tempo": "Тяжелее"
+    },
+    "requiredLevelsBeforeAutomaticUse": [
+      "easy",
+      "steady",
+      "tempo"
+    ],
+    "allowedResistanceLevels": {
+      "min": 1,
+      "max": 32
+    }
+  },
+  "customDuration": {
+    "minimumMinutes": 30,
+    "minuteIncrement": 1,
+    "basePresetSelection": "largestPresetNotExceedingRequestedDuration",
+    "addExtraSecondsToPhase": "durationFill"
+  },
+  "sources": {
+    "recovery": "https://www.zwift.com/eu-fr/news/29036-workouts-to-get-you-race-ready",
+    "zwift": "https://www.zwift.com/ca/news/33210-zwift-indoor-cycling-workouts-between-30-60-minutes",
+    "britishCycling": "https://www.britishcycling.org.uk/knowledge/article/izn20140529-Indoor-Training-Sessions-0"
+  },
+  "workouts": [
+    {
+      "id": "recovery-30",
+      "template": "recovery",
+      "title": "Восстановление",
+      "durationMinutes": 30,
+      "intensity": "easy",
+      "sourceIds": [
+        "recovery"
+      ],
+      "segments": [
+        {
+          "durationSeconds": 300,
+          "effort": "easy",
+          "phase": "warmup"
+        },
+        {
+          "durationSeconds": 1200,
+          "effort": "easy",
+          "phase": "durationFill"
+        },
+        {
+          "durationSeconds": 300,
+          "effort": "easy",
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "endurance-30",
+      "template": "endurance",
+      "title": "Ровная выносливость",
+      "durationMinutes": 30,
+      "intensity": "moderate",
+      "sourceIds": [
+        "zwift"
+      ],
+      "segments": [
+        {
+          "durationSeconds": 300,
+          "effort": "easy",
+          "phase": "warmup"
+        },
+        {
+          "durationSeconds": 1200,
+          "effort": "steady",
+          "phase": "durationFill"
+        },
+        {
+          "durationSeconds": 300,
+          "effort": "easy",
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "tempo-30",
+      "template": "tempo",
+      "title": "Темповые блоки",
+      "durationMinutes": 30,
+      "intensity": "elevated",
+      "sourceIds": [
+        "zwift",
+        "britishCycling"
+      ],
+      "segments": [
+        {
+          "durationSeconds": 300,
+          "effort": "easy",
+          "phase": "warmup"
+        },
+        {
+          "durationSeconds": 360,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 120,
+          "effort": "easy",
+          "phase": "recovery"
+        },
+        {
+          "durationSeconds": 360,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 360,
+          "effort": "steady",
+          "phase": "durationFill"
+        },
+        {
+          "durationSeconds": 300,
+          "effort": "easy",
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "pyramid-30",
+      "template": "pyramid",
+      "title": "Пирамида",
+      "durationMinutes": 30,
+      "intensity": "elevated",
+      "sourceIds": [
+        "britishCycling"
+      ],
+      "segments": [
+        {
+          "durationSeconds": 300,
+          "effort": "easy",
+          "phase": "warmup"
+        },
+        {
+          "durationSeconds": 120,
+          "effort": "steady",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 180,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 120,
+          "effort": "steady",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 780,
+          "effort": "steady",
+          "phase": "durationFill"
+        },
+        {
+          "durationSeconds": 300,
+          "effort": "easy",
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "intervals-30",
+      "template": "intervals",
+      "title": "Короткие интервалы",
+      "durationMinutes": 30,
+      "intensity": "elevated",
+      "sourceIds": [
+        "britishCycling"
+      ],
+      "segments": [
+        {
+          "durationSeconds": 300,
+          "effort": "easy",
+          "phase": "warmup"
+        },
+        {
+          "durationSeconds": 20,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 40,
+          "effort": "easy",
+          "phase": "recovery"
+        },
+        {
+          "durationSeconds": 20,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 40,
+          "effort": "easy",
+          "phase": "recovery"
+        },
+        {
+          "durationSeconds": 20,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 40,
+          "effort": "easy",
+          "phase": "recovery"
+        },
+        {
+          "durationSeconds": 20,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 40,
+          "effort": "easy",
+          "phase": "recovery"
+        },
+        {
+          "durationSeconds": 20,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 40,
+          "effort": "easy",
+          "phase": "recovery"
+        },
+        {
+          "durationSeconds": 20,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 40,
+          "effort": "easy",
+          "phase": "recovery"
+        },
+        {
+          "durationSeconds": 840,
+          "effort": "steady",
+          "phase": "durationFill"
+        },
+        {
+          "durationSeconds": 300,
+          "effort": "easy",
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "recovery-40",
+      "template": "recovery",
+      "title": "Восстановление",
+      "durationMinutes": 40,
+      "intensity": "easy",
+      "sourceIds": [
+        "recovery"
+      ],
+      "segments": [
+        {
+          "durationSeconds": 420,
+          "effort": "easy",
+          "phase": "warmup"
+        },
+        {
+          "durationSeconds": 1680,
+          "effort": "easy",
+          "phase": "durationFill"
+        },
+        {
+          "durationSeconds": 300,
+          "effort": "easy",
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "endurance-40",
+      "template": "endurance",
+      "title": "Ровная выносливость",
+      "durationMinutes": 40,
+      "intensity": "moderate",
+      "sourceIds": [
+        "zwift"
+      ],
+      "segments": [
+        {
+          "durationSeconds": 420,
+          "effort": "easy",
+          "phase": "warmup"
+        },
+        {
+          "durationSeconds": 1680,
+          "effort": "steady",
+          "phase": "durationFill"
+        },
+        {
+          "durationSeconds": 300,
+          "effort": "easy",
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "tempo-40",
+      "template": "tempo",
+      "title": "Темповые блоки",
+      "durationMinutes": 40,
+      "intensity": "elevated",
+      "sourceIds": [
+        "zwift",
+        "britishCycling"
+      ],
+      "segments": [
+        {
+          "durationSeconds": 420,
+          "effort": "easy",
+          "phase": "warmup"
+        },
+        {
+          "durationSeconds": 360,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 120,
+          "effort": "easy",
+          "phase": "recovery"
+        },
+        {
+          "durationSeconds": 360,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 120,
+          "effort": "easy",
+          "phase": "recovery"
+        },
+        {
+          "durationSeconds": 360,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 360,
+          "effort": "steady",
+          "phase": "durationFill"
+        },
+        {
+          "durationSeconds": 300,
+          "effort": "easy",
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "pyramid-40",
+      "template": "pyramid",
+      "title": "Пирамида",
+      "durationMinutes": 40,
+      "intensity": "elevated",
+      "sourceIds": [
+        "britishCycling"
+      ],
+      "segments": [
+        {
+          "durationSeconds": 420,
+          "effort": "easy",
+          "phase": "warmup"
+        },
+        {
+          "durationSeconds": 120,
+          "effort": "steady",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 180,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 120,
+          "effort": "steady",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 180,
+          "effort": "easy",
+          "phase": "recovery"
+        },
+        {
+          "durationSeconds": 120,
+          "effort": "steady",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 180,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 120,
+          "effort": "steady",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 660,
+          "effort": "steady",
+          "phase": "durationFill"
+        },
+        {
+          "durationSeconds": 300,
+          "effort": "easy",
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "intervals-40",
+      "template": "intervals",
+      "title": "Короткие интервалы",
+      "durationMinutes": 40,
+      "intensity": "elevated",
+      "sourceIds": [
+        "britishCycling"
+      ],
+      "segments": [
+        {
+          "durationSeconds": 420,
+          "effort": "easy",
+          "phase": "warmup"
+        },
+        {
+          "durationSeconds": 20,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 40,
+          "effort": "easy",
+          "phase": "recovery"
+        },
+        {
+          "durationSeconds": 20,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 40,
+          "effort": "easy",
+          "phase": "recovery"
+        },
+        {
+          "durationSeconds": 20,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 40,
+          "effort": "easy",
+          "phase": "recovery"
+        },
+        {
+          "durationSeconds": 20,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 40,
+          "effort": "easy",
+          "phase": "recovery"
+        },
+        {
+          "durationSeconds": 20,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 40,
+          "effort": "easy",
+          "phase": "recovery"
+        },
+        {
+          "durationSeconds": 20,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 40,
+          "effort": "easy",
+          "phase": "recovery"
+        },
+        {
+          "durationSeconds": 20,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 40,
+          "effort": "easy",
+          "phase": "recovery"
+        },
+        {
+          "durationSeconds": 20,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 40,
+          "effort": "easy",
+          "phase": "recovery"
+        },
+        {
+          "durationSeconds": 1200,
+          "effort": "steady",
+          "phase": "durationFill"
+        },
+        {
+          "durationSeconds": 300,
+          "effort": "easy",
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "recovery-50",
+      "template": "recovery",
+      "title": "Восстановление",
+      "durationMinutes": 50,
+      "intensity": "easy",
+      "sourceIds": [
+        "recovery"
+      ],
+      "segments": [
+        {
+          "durationSeconds": 480,
+          "effort": "easy",
+          "phase": "warmup"
+        },
+        {
+          "durationSeconds": 2100,
+          "effort": "easy",
+          "phase": "durationFill"
+        },
+        {
+          "durationSeconds": 420,
+          "effort": "easy",
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "endurance-50",
+      "template": "endurance",
+      "title": "Ровная выносливость",
+      "durationMinutes": 50,
+      "intensity": "moderate",
+      "sourceIds": [
+        "zwift"
+      ],
+      "segments": [
+        {
+          "durationSeconds": 480,
+          "effort": "easy",
+          "phase": "warmup"
+        },
+        {
+          "durationSeconds": 2100,
+          "effort": "steady",
+          "phase": "durationFill"
+        },
+        {
+          "durationSeconds": 420,
+          "effort": "easy",
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "tempo-50",
+      "template": "tempo",
+      "title": "Темповые блоки",
+      "durationMinutes": 50,
+      "intensity": "elevated",
+      "sourceIds": [
+        "zwift",
+        "britishCycling"
+      ],
+      "segments": [
+        {
+          "durationSeconds": 480,
+          "effort": "easy",
+          "phase": "warmup"
+        },
+        {
+          "durationSeconds": 480,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 180,
+          "effort": "easy",
+          "phase": "recovery"
+        },
+        {
+          "durationSeconds": 480,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 180,
+          "effort": "easy",
+          "phase": "recovery"
+        },
+        {
+          "durationSeconds": 480,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 300,
+          "effort": "steady",
+          "phase": "durationFill"
+        },
+        {
+          "durationSeconds": 420,
+          "effort": "easy",
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "pyramid-50",
+      "template": "pyramid",
+      "title": "Пирамида",
+      "durationMinutes": 50,
+      "intensity": "elevated",
+      "sourceIds": [
+        "britishCycling"
+      ],
+      "segments": [
+        {
+          "durationSeconds": 480,
+          "effort": "easy",
+          "phase": "warmup"
+        },
+        {
+          "durationSeconds": 180,
+          "effort": "steady",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 240,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 180,
+          "effort": "steady",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 180,
+          "effort": "easy",
+          "phase": "recovery"
+        },
+        {
+          "durationSeconds": 180,
+          "effort": "steady",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 240,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 180,
+          "effort": "steady",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 720,
+          "effort": "steady",
+          "phase": "durationFill"
+        },
+        {
+          "durationSeconds": 420,
+          "effort": "easy",
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "intervals-50",
+      "template": "intervals",
+      "title": "Короткие интервалы",
+      "durationMinutes": 50,
+      "intensity": "elevated",
+      "sourceIds": [
+        "britishCycling"
+      ],
+      "segments": [
+        {
+          "durationSeconds": 480,
+          "effort": "easy",
+          "phase": "warmup"
+        },
+        {
+          "durationSeconds": 20,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 40,
+          "effort": "easy",
+          "phase": "recovery"
+        },
+        {
+          "durationSeconds": 20,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 40,
+          "effort": "easy",
+          "phase": "recovery"
+        },
+        {
+          "durationSeconds": 20,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 40,
+          "effort": "easy",
+          "phase": "recovery"
+        },
+        {
+          "durationSeconds": 20,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 40,
+          "effort": "easy",
+          "phase": "recovery"
+        },
+        {
+          "durationSeconds": 20,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 40,
+          "effort": "easy",
+          "phase": "recovery"
+        },
+        {
+          "durationSeconds": 20,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 40,
+          "effort": "easy",
+          "phase": "recovery"
+        },
+        {
+          "durationSeconds": 20,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 40,
+          "effort": "easy",
+          "phase": "recovery"
+        },
+        {
+          "durationSeconds": 20,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 40,
+          "effort": "easy",
+          "phase": "recovery"
+        },
+        {
+          "durationSeconds": 20,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 40,
+          "effort": "easy",
+          "phase": "recovery"
+        },
+        {
+          "durationSeconds": 20,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 40,
+          "effort": "easy",
+          "phase": "recovery"
+        },
+        {
+          "durationSeconds": 1500,
+          "effort": "steady",
+          "phase": "durationFill"
+        },
+        {
+          "durationSeconds": 420,
+          "effort": "easy",
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "recovery-60",
+      "template": "recovery",
+      "title": "Восстановление",
+      "durationMinutes": 60,
+      "intensity": "easy",
+      "sourceIds": [
+        "recovery"
+      ],
+      "segments": [
+        {
+          "durationSeconds": 600,
+          "effort": "easy",
+          "phase": "warmup"
+        },
+        {
+          "durationSeconds": 2520,
+          "effort": "easy",
+          "phase": "durationFill"
+        },
+        {
+          "durationSeconds": 480,
+          "effort": "easy",
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "endurance-60",
+      "template": "endurance",
+      "title": "Ровная выносливость",
+      "durationMinutes": 60,
+      "intensity": "moderate",
+      "sourceIds": [
+        "zwift"
+      ],
+      "segments": [
+        {
+          "durationSeconds": 600,
+          "effort": "easy",
+          "phase": "warmup"
+        },
+        {
+          "durationSeconds": 2520,
+          "effort": "steady",
+          "phase": "durationFill"
+        },
+        {
+          "durationSeconds": 480,
+          "effort": "easy",
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "tempo-60",
+      "template": "tempo",
+      "title": "Темповые блоки",
+      "durationMinutes": 60,
+      "intensity": "elevated",
+      "sourceIds": [
+        "zwift",
+        "britishCycling"
+      ],
+      "segments": [
+        {
+          "durationSeconds": 600,
+          "effort": "easy",
+          "phase": "warmup"
+        },
+        {
+          "durationSeconds": 600,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 180,
+          "effort": "easy",
+          "phase": "recovery"
+        },
+        {
+          "durationSeconds": 600,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 180,
+          "effort": "easy",
+          "phase": "recovery"
+        },
+        {
+          "durationSeconds": 600,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 360,
+          "effort": "steady",
+          "phase": "durationFill"
+        },
+        {
+          "durationSeconds": 480,
+          "effort": "easy",
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "pyramid-60",
+      "template": "pyramid",
+      "title": "Пирамида",
+      "durationMinutes": 60,
+      "intensity": "elevated",
+      "sourceIds": [
+        "britishCycling"
+      ],
+      "segments": [
+        {
+          "durationSeconds": 600,
+          "effort": "easy",
+          "phase": "warmup"
+        },
+        {
+          "durationSeconds": 180,
+          "effort": "steady",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 240,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 180,
+          "effort": "steady",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 180,
+          "effort": "easy",
+          "phase": "recovery"
+        },
+        {
+          "durationSeconds": 180,
+          "effort": "steady",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 240,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 180,
+          "effort": "steady",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 1140,
+          "effort": "steady",
+          "phase": "durationFill"
+        },
+        {
+          "durationSeconds": 480,
+          "effort": "easy",
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "intervals-60",
+      "template": "intervals",
+      "title": "Короткие интервалы",
+      "durationMinutes": 60,
+      "intensity": "elevated",
+      "sourceIds": [
+        "britishCycling"
+      ],
+      "segments": [
+        {
+          "durationSeconds": 600,
+          "effort": "easy",
+          "phase": "warmup"
+        },
+        {
+          "durationSeconds": 20,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 40,
+          "effort": "easy",
+          "phase": "recovery"
+        },
+        {
+          "durationSeconds": 20,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 40,
+          "effort": "easy",
+          "phase": "recovery"
+        },
+        {
+          "durationSeconds": 20,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 40,
+          "effort": "easy",
+          "phase": "recovery"
+        },
+        {
+          "durationSeconds": 20,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 40,
+          "effort": "easy",
+          "phase": "recovery"
+        },
+        {
+          "durationSeconds": 20,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 40,
+          "effort": "easy",
+          "phase": "recovery"
+        },
+        {
+          "durationSeconds": 20,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 40,
+          "effort": "easy",
+          "phase": "recovery"
+        },
+        {
+          "durationSeconds": 20,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 40,
+          "effort": "easy",
+          "phase": "recovery"
+        },
+        {
+          "durationSeconds": 20,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 40,
+          "effort": "easy",
+          "phase": "recovery"
+        },
+        {
+          "durationSeconds": 20,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 40,
+          "effort": "easy",
+          "phase": "recovery"
+        },
+        {
+          "durationSeconds": 20,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 40,
+          "effort": "easy",
+          "phase": "recovery"
+        },
+        {
+          "durationSeconds": 20,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 40,
+          "effort": "easy",
+          "phase": "recovery"
+        },
+        {
+          "durationSeconds": 20,
+          "effort": "tempo",
+          "phase": "work"
+        },
+        {
+          "durationSeconds": 40,
+          "effort": "easy",
+          "phase": "recovery"
+        },
+        {
+          "durationSeconds": 1800,
+          "effort": "steady",
+          "phase": "durationFill"
+        },
+        {
+          "durationSeconds": 480,
+          "effort": "easy",
+          "phase": "cooldown"
+        }
+      ]
+    }
+  ]
+}
